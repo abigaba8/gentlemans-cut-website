@@ -1,0 +1,38 @@
+# Gentleman's Cut – Buyer Licence
+
+Thank you for purchasing the Gentleman's Cut Website Template!
+
+## 1. Permitted Use
+
+After purchasing this template, you may:
+
+- Use the website for one barber shop or grooming business.
+- Customise the website name, colours, text, prices and contact details.
+- Replace the demonstration photographs with your own photographs.
+- Modify the HTML, CSS and JavaScript to suit your business.
+- Publish the customised website for your business.
+
+## 2. Restrictions
+
+You may not:
+
+- Resell or redistribute the original template or its source files as a competing template.
+- Share the purchased template files publicly.
+- Sell or redistribute the included Pexels photographs as standalone images.
+- Claim ownership of third-party photographs or other third-party assets.
+
+## 3. Third-Party Assets
+
+Some photographs included in this template are sourced from Pexels and remain subject to the Pexels Licence.
+
+Refer to `ASSET-LICENSES.md` for photographer names and original photo sources.
+
+## 4. Ownership
+
+The original website code and design created for Gentleman's Cut remain the property of the template creator. Third-party assets remain subject to their respective licences.
+
+## 5. Support
+
+The buyer is responsible for customising and maintaining their website unless additional support is agreed separately.
+
+Thank you for choosing Gentleman's Cut!
